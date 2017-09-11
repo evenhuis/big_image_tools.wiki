@@ -3,6 +3,8 @@
 ## Installing and running the script
 1. Save the .ijm file to the directory.
 2. In Fiji, from File > New > Script...
+3. Open the .ijm file
+4. Run the script from script window
 
 ## Settings and thresholds
 The key parameters for processing the file are currently at the top of the script 
@@ -12,4 +14,18 @@ The key parameters for processing the file are currently at the top of the scrip
 * `gthresh` : threshold to detect total intensity within the image from the white-balanced image
 * `bthresh` : threshold to detect the intensity on the brown channel. 
 
-## Processing 
+## Processing steps
+When the script is run the following steps are taken:
+1. A thumbnail file is create with each dimension reduced by `nred`.  This contains 4 slices
+* reduced version of the raw image
+* a greyscale layer
+* a white-balanced layer
+* the brown channel of interest
+
+2. The reduced image is create by opening full resolution sub-images and down sampling using a median filter.
+
+3. The reduced image is converted to greyscale.  The outline is found by
+* Gaussian blurring of 4 pixels
+* Threshold of `othresh`
+* 4 erosion steps  
+ 
