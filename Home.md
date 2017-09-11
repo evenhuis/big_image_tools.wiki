@@ -1,6 +1,6 @@
 # Big image colour deconvolution 
 
-![](images/reduced.png)
+[[images/reduced.png|ALT TEXT]]
 
 ## Installing and running the script
 1. Save the .ijm file to the directory.
