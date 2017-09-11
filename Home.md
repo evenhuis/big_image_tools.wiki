@@ -1,5 +1,7 @@
 # Big image colour deconvolution 
 
+/Users/evenhuis/Screenshots/Screen Shot 2017-09-11 at 3.43.24 pm.png
+
 ## Installing and running the script
 1. Save the .ijm file to the directory.
 2. In Fiji, from File > New > Script...
