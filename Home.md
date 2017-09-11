@@ -4,14 +4,7 @@ Here's a visual example of how large images can be processed efficiently:
 [[images/reduced.png| ]]
 The image is divided up into manageable chunks and the pixels for each sub-image are counted.
 The number of pixels are reported in a table as:
-`id  Total_lo   Total_mid  Total_hi   Grey_fill_lo  Grey_fill_mid  Grey_fill_hi  Brown_fill_lo  Brown_fill_mid  Brown_fill_hi`
-`1   A0         10515125   10558125   10610675      4548149        5067423       5473491        276476          301098         320590`
-`2   A1         17340900   17393275   17432800      8318051        9249059       10004696       1048764         1134616        1202787`
-...
-`26  Summed     286101350  287050550  288178325     107012065      118978013     128381832      5866150         6446185        6916537`
-`27  Downsized  286101350  287050550  288178325     109823725      122118150     131698650      5910700         6501675        6977950`
-`28  Thresh     190        200        210           186            190           193            186             190            193
-`
+
 
 
 ## Installing and running the script
