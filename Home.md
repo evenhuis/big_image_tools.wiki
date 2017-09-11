@@ -2,7 +2,7 @@
 
 ## Installing and running the script
 1. Save the .ijm file to the directory.
-2. In Fiji, from File
+2. In Fiji, from File > New > Script...
 
 ## Settings and thresholds
 The key parameters for processing the file are currently at the top of the script 
