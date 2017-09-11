@@ -24,8 +24,19 @@ When the script is run the following steps are taken:
 
 2. The reduced image is create by opening full resolution sub-images and down sampling using a median filter.
 
-3. The reduced image is converted to greyscale.  The outline is found by
+3. The reduced image is converted to greyscale.  The sample outline is found by:
 * Gaussian blurring of 4 pixels
 * Threshold of `othresh`
 * 4 erosion steps  
+The outline threshold is run for high, medium and low settings to give an estimate of the variation. 
+
+4. Image is white-balanced by using the area outside the sample.
+
+5. White-balanced corrected file is deconvolved using the a set of colour coordinates
+
+At this point set of pixel measures are calculated:
+* `Total`   : the number of pixels in the sample 
+* `Grey_fill` : the number of pixels above `gthresh` in sample area
+* `Brown_fill` : the number of pixels above `bthresh` in sample area 
+
  
